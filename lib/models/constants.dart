@@ -8,9 +8,6 @@ import 'data_model.dart';
 
 class UPConstants{
 
-  // Images
-  static const String profile = 'assets/images/profile.jpeg';
-
   // Colors
   static const Color primaryColor = Color(0xFFFECA1F);
   static final Color dark = Color(0xFF21242C);
